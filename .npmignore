@@ -1,0 +1,17 @@
+src/
+test/
+tsconfig*.json
+webpack.config.js
+jest.config.js
+.eslintrc.json
+.prettierrc
+.husky/
+.gitignore
+.npmignore
+
+# Source files
+*.ts
+!*.d.ts
+
+# Build files
+*.map
